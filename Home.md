@@ -3,7 +3,7 @@
 This project is probably similar to others you've seen.  The main difference is probably that I added a Qi wireless charge receiver to recharge the onboard Lithium polymer battery.
 
 Here's the finished project.
-![Run Rebel!](https://github.com/HuntingPhoenix/XWM-Gozanti-LED-Mod/blob/master/Final.jpg)
+![Run Rebel!](https://github.com/HuntingPhoenix/XWM-Gozanti-LED-Mod/blob/master/images/Final.jpg)
 
 ## Parts list
 ***
