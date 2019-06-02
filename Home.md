@@ -27,7 +27,7 @@ The Qi retainer is to keep the loop from sliding around, and the last file holds
 
 ## Circuits
 ***
-(to do)
+![](https://github.com/HuntingPhoenix/XWM-Gozanti-LED-Mod/blob/master/images/circuit.png)
 
 ## Assembly notes
 ***
