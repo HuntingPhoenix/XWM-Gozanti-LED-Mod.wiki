@@ -28,6 +28,9 @@ The Qi retainer is to keep the loop from sliding around, and the last file holds
 ## Circuits
 ***
 ![](https://github.com/HuntingPhoenix/XWM-Gozanti-LED-Mod/blob/master/images/circuit.png)
+Note that I have no idea the induction on the loop, I just picked up the coil + IC from Adafruit.
+
+**Note that this seems to be a simple Qi charging circuit!**  I can't charge this with a "nice" charger.  My Samsung branded charger + transmitter won't do it.  A cheap Qi transmitter and a simple USB power supply work.
 
 ## Assembly notes
 ***
